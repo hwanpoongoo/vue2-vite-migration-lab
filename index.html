@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vue 2 Migration Lab</title>
+  </head>
+  <body>
+    <div id="app" data-server-shell="vue2-replaces-this-node">
+      This server shell is intentionally replaced by Vue 2 mounting.
+    </div>
+    <aside class="constructor-zone" aria-label="Legacy constructor mounts">
+      <div id="legacy-extend-mount"></div>
+      <div id="legacy-destroy-mount"></div>
+      <div id="legacy-compile-mount"></div>
+    </aside>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
